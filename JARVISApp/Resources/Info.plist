@@ -1,0 +1,195 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleDisplayName</key>
+    <string>JARVIS</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.jarvis.ios</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>JARVIS</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+    <key>UILaunchScreen</key>
+    <dict/>
+    <key>UIRequiredDeviceCapabilities</key>
+    <array>
+        <string>armv7</string>
+    </array>
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+    </array>
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationPortraitUpsideDown</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+
+    <!-- Permissions -->
+    <key>NSCameraUsageDescription</key>
+    <string>JARVIS needs camera access for vision analysis, face recognition, and video calls.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>JARVIS needs microphone access for voice commands, speech recognition, and voice chat.</string>
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>JARVIS uses your location for weather, local information, and proximity-based features.</string>
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>JARVIS uses background location for proactive notifications, geofencing, and location-based automations.</string>
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>JARVIS needs photo library access to set your avatar and analyze images.</string>
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>JARVIS saves generated images and captured photos to your library.</string>
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>JARVIS uses speech recognition for voice commands and voice chat.</string>
+    <key>NSFaceIDUsageDescription</key>
+    <string>JARVIS uses Face ID for secure authentication and quick access.</string>
+    <key>NSLocalNetworkUsageDescription</key>
+    <string>JARVIS uses local network to connect to your JARVIS server.</string>
+    <key>NSBluetoothAlwaysUsageDescription</key>
+    <string>JARVIS uses Bluetooth for device discovery and peripheral communication.</string>
+    <key>NSUserTrackingUsageDescription</key>
+    <string>JARVIS uses tracking for analytics and personalized experience.</string>
+
+    <!-- Background Modes -->
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>audio</string>
+        <string>location</string>
+        <string>background-processing</string>
+        <string>background-fetch</string>
+    </array>
+
+    <!-- App Groups (for widget sharing) -->
+    <key>com.apple.security.application-groups</key>
+    <array>
+        <string>group.com.jarvis.ios</string>
+    </array>
+
+    <!-- Associated Domains (for universal links) -->
+    <key>com.apple.developer.associated-domains</key>
+    <array>
+        <string>applinks:jarvis.your-domain.com</string>
+    </array>
+
+    <!-- Siri Shortcuts / App Intents -->
+    <key>NSUserActivityTypes</key>
+    <array>
+        <string>com.jarvis.ios.ask</string>
+        <string>com.jarvis.ios.control</string>
+        <string>com.jarvis.ios.query</string>
+    </array>
+
+    <!-- Widgets -->
+    <key>com.apple.widgetkit.widget bundle identifiers</key>
+    <array>
+        <string>com.jarvis.ios.widgets</string>
+    </array>
+
+    <!-- Live Activities -->
+    <key>NSSupportsLiveActivities</key>
+    <true/>
+
+    <!-- File Provider (for document access) -->
+    <key>UISupportsDocumentBrowser</key>
+    <true/>
+
+    <!-- URL Schemes -->
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>jarvis</string>
+            </array>
+            <key>CFBundleURLName</key>
+            <string>com.jarvis.ios</string>
+        </dict>
+    </array>
+
+    <!-- App Transport Security -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <true/>
+        <key>NSExceptionDomains</key>
+        <dict>
+            <key>136.80.124.136</key>
+            <dict>
+                <key>NSExceptionAllowsInsecureHTTPLoads</key>
+                <true/>
+            </dict>
+        </dict>
+    </dict>
+
+    <!-- Privacy - Contacts -->
+    <key>NSContactsUsageDescription</key>
+    <string>JARVIS accesses contacts for calling, messaging, and contact-based commands.</string>
+
+    <!-- Privacy - Calendars -->
+    <key>NSCalendarsUsageDescription</key>
+    <string>JARVIS accesses calendar for scheduling, reminders, and event management.</string>
+
+    <!-- Privacy - Reminders -->
+    <key>NSRemindersUsageDescription</key>
+    <string>JARVIS accesses reminders for task management and voice reminders.</string>
+
+    <!-- HealthKit (if used) -->
+    <key>NSHealthShareUsageDescription</key>
+    <string>JARVIS reads health data for wellness insights and proactive care.</string>
+    <key>NSHealthUpdateUsageDescription</key>
+    <string>JARVIS writes health data for fitness tracking and wellness.</string>
+
+    <!-- Background App Refresh -->
+    <key>BGTaskSchedulerPermittedIdentifiers</key>
+    <array>
+        <string>com.jarvis.ios.background-sync</string>
+        <string>com.jarvis.ios.model-download</string>
+    </array>
+
+    <!-- WidgetKit -->
+    <key>WidgetKit</key>
+    <dict>
+        <key>WidgetBundleIdentifier</key>
+        <string>com.jarvis.ios.widgets</string>
+    </dict>
+
+    <!-- Live Activities -->
+    <key>UIApplicationSupportsLiveActivities</key>
+    <true/>
+
+    <!-- Minimum iOS Version -->
+    <key>MinimumOSVersion</key>
+    <string>17.0</string>
+
+    <!-- Supported Architectures -->
+    <key>UIRequiredDeviceCapabilities</key>
+    <array>
+        <string>arm64</string>
+    </array>
+
+    <!-- App Clips (optional) -->
+    <!-- <key>NSAppClip</key>
+    <dict>
+        <key>AppClipBundleIdentifier</key>
+        <string>com.jarvis.ios.clip</string>
+    </dict> -->
+
+    <!-- TestFlight -->
+    <key>ITSAppUsesNonExemptEncryption</key>
+    <false/>
+</dict>
+</plist>
